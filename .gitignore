@@ -1,0 +1,4 @@
+build/
+dist/
+capsules.dat
+*.class
